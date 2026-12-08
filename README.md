@@ -8,8 +8,7 @@ The Iris dataset consists of 150 samples from three species of iris flowers (Iri
 
 ## Neural Network Model
 
-<img width="722" height="892" alt="Screenshot 2026-12-07 105803" src="https://github.com/user-attachments/assets/c1d91509-3ac9-4582-ae81-b539ddccdecf" />
-
+<img width="1106" height="493" alt="Screenshot 2026-12-08 191545" src="https://github.com/user-attachments/assets/2051572f-0b14-411c-88bc-a84cb01ab6d7" />
 
 ## DESIGN STEPS
 ### STEP 1: 
